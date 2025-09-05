@@ -1,0 +1,9 @@
+Inflation Calculator
+- I should make an inflation calculator
+- I'm gonna program it in Java
+- You can type in a year and type in another year
+       - Ensure that the second year is greater than the first
+       - Ensure that neither year is greater than 2025, unless I choose to make part of it to guess how high inflation is next year
+- Basically how it's gonna work is that I'm going to make an enum that has year 1825 through 2025, each year has a number that represents the value of a dollar and when you put in a number, it'll do the math to find the ratio of the change of the value and then multiply that ratio by how much money the person wanted to convert
+- The output should say something like "The inflation from <year1> to <year2> is <num>% meaning that your <given_num> would be worth <math_num>
+- Debating if I should make it to where you can insert both years or it'll just use the current year, or maybe I'll just ask the current year

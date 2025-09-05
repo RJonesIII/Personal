@@ -1,0 +1,53 @@
+
+In this program, you are operating a dealership. You sell cars. Each car has a year, type, price, condition, recommended credit, and color.
+A customer will come every minute/30 seconds (or maybe it'll speed up gradually), if you are busy with a customer while another customer comes in, you 
+will get a strike. Every 5 strikes you lose a star. You can also lose stars by selling cars to people who can't afford them or have a lower credit 
+score than the car has recommended. 
+
+A customer has a random name, made up of a first and last name in a list. They will have a random credit score between 400 - 900. They will also have 
+a random cash balance. They will also have a desire, maybe they'll prefer a newer car, or a red one, it will tell you. 
+You choose whether to sell the vehicle or finance the vehicle or kick the person off the lot, but every three times you do that, you will get a strike.
+
+Your inventory of cars should stay at 10, everytime you sell one, a new one appears with random stats. You try to sell as many cars as you can. If you have
+five stars and you sell a car, you get five points, 4 stars, 4 points and so on. You have to get the best score you can. 
+
+You can also reroll your cars for a set price and get ten new cars. Or maybe buy a star for a set price.You can also change the car color for a set price
+
+
+Nouns
+-------------
+Dealership
+    name
+    inventory
+    strikes
+    stars
+    queue
+    money
+Cars
+    price
+    type
+    condition X
+    recommended credit
+    color
+Customer
+    name (maybe)
+    credit score
+    cash balance
+    desire -
+
+
+Verbs
+------------
+operating
+
+sell - Dealership
+come 
+get strike - Dealership
+lose star - Dealership
+prefer 
+kick out - dealership
+buy car 
+reroll - Dealership
+buy star - Dealership
+change color - Dealership
+
